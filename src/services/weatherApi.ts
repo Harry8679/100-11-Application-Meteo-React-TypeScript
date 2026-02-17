@@ -3,6 +3,7 @@ import type {
   ApiForecastResponse,
   WeatherData,
   ForecastDay,
+  ApiForecastItem,
 } from '../types';
 
 const API_KEY = import.meta.env.VITE_OPENWEATHER_API_KEY as string;
