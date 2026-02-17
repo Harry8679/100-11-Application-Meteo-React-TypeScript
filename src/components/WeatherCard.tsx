@@ -2,7 +2,7 @@ import {
   convertTemperature,
   getTemperatureSymbol,
   getWeatherIconUrl,
-  getWeatherBackground,
+//   getWeatherBackground,
 } from '../utils/weatherUtils';
 import { formatDate } from '../utils/dateUtils';
 import type { WeatherCardProps } from '../types';
