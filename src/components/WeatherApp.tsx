@@ -26,7 +26,7 @@ export const WeatherApp = () => {
     : 'from-blue-500 to-blue-700';
 
   return (
-    <div className={`min-h-screen bg-gradient-to-br ${background} transition-all duration-1000 p-4 md:p-8`}>
+    <div className={`min-h-screen bg-linear-to-br ${background} transition-all duration-1000 p-4 md:p-8`}>
       <div className="max-w-4xl mx-auto">
         {/* Header */}
         <div className="text-center mb-8">
